@@ -1,12 +1,17 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('data-binding');
+  color: string = 'blue';
+  title: string = 'Angular 16 Signal Example';
+
+  isActive: boolean = true;
+  isActiveTwo: boolean = false;
+
+  name: string = 'DVP';
 }
